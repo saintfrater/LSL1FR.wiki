@@ -2,11 +2,11 @@
 | ----		| ------			| ------			| -------		|
 | 000 		| Main Game script	| Game Script 		| 98%			|
 | 001	 	| Super Larry 		| Script			| 				|
-| 002 		| Age Question 2 	| Script			|				|
-| 003 		| Age Question 3 	| Script	 	 	|				|
-| 004 		| Age Question 4 	| Script	  		|				|
+| 002 		| Age Question 2 	| Script			| 5%				|
+| 003 		| Age Question 3 	| Script	 	 	| 5%				|
+| 004 		| Age Question 4 	| Script	  		| 5%				|
 | 006 		| Startup Screen 	| Screen 			| 50%			|
-| 008 		| Sierra Lab 		| Screen	 		|		 		|
+| 008 		| Sierra Lab 		| Screen	 		| 95%		 		|
 | 009 		| Bad Alley 		| Screen	 		| 		 		|
 | 010 		| Taxi Cab 			| Screen	 		| 		 		|
 | 011 		| Outside Lefty's Bar| Screen			| 				|
