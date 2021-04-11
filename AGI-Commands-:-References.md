@@ -1,8 +1,4 @@
 Thanks to the Sarien team and to Nick Sonneveld for some info on the unknown commands.  
-  
-Table of Contents
-
-[[_TOC_]]
 
 # I ARITHMETIC COMMANDS
 Commands that operate on variables  
