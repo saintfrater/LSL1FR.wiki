@@ -51,7 +51,7 @@ Variables ID < 200 are more or less globals, variable ID > 200 are more local va
 | varGameTimeMinute | v116 | in Game Time (Minutes) |
 | varGameTimeSecond | v115 | in Game Time (seconds) |
 
-For timing and timers see [[Logic - Timing and timers]]
+For timing and timers see [[Reference - Timing-and-Timers]]
 
 ### Questionnaire State Machine
 
