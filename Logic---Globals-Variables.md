@@ -1,7 +1,3 @@
-# Flags
-
-Flags ID < 100 are more or less globals, flags ID > 100 can be used locally by the logic.  
-
 # Variables
 
 Variables ID < 200 are more or less globals, variable ID > 200 are more local variables.  
