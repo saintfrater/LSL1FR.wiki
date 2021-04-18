@@ -41,6 +41,8 @@ les Variables ID < 100 sont globales, les Variables ID > 100 sont locales à la 
 
 ## Global Game variables
 
+Obviously, Al was somehow replicate some "common" variable for his own usage.  
+
 | Variable | VariableID | Descr |
 | -------- | ---------- | ----- |
 | varTimeLastElapsedSeconds | v43 | |
