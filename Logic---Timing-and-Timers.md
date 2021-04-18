@@ -1,5 +1,4 @@
-Larry is using a lot of timing and timer:    
-
+Larry is using a lot of timing and timer, their are all handled by logic0.  
 To avoid loop in timer (when timer goes below 0 their value is set to 255, not -1; due to the fact that AGI doesn't handle negative variables very well.
 
 # In game Time 
