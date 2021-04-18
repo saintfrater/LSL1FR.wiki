@@ -1,11 +1,10 @@
 # Flags
 
-les flags ID < 100 sont globaux, les flags ID > 100 sont locaux à la room/Logic
-
+Flags ID < 100 are more or less globals, flags ID > 100 can be used locally by the logic.  
 
 # Variables
 
-les Variables ID < 100 sont globales, les Variables ID > 100 sont locales à la room/logic
+Variables ID < 200 are more or less globals, variable ID > 200 are more local variables.  
 
 ## Generics (common) AGI VariablesID
 
@@ -41,8 +40,6 @@ les Variables ID < 100 sont globales, les Variables ID > 100 sont locales à la 
 
 ## Global Game variables
 
-Obviously, Al was somehow replicate some "common" variable for his own usage.  
-
 | Variable | VariableID | Descr |
 | -------- | ---------- | ----- |
 | varTimeLastElapsedSeconds | v43 | |
@@ -58,6 +55,7 @@ Obviously, Al was somehow replicate some "common" variable for his own usage.
 | varGameTimeMinute | v116 | in Game Time (Minutes) |
 | varGameTimeSecond | v115 | in Game Time (seconds) |
 
+For timing and timers see page
 
 ### Questionnaire State Machine
 
