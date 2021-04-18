@@ -72,14 +72,89 @@ Determines the output mode of `print` and `print_at`
 | boolDebugInGame | f30 | set to debug question / cheat in game|
 | boolCallDebugger | f32 | |
 | | f33 | |
+| | f34 | |
+| | f35 | |
+| | f36 | |
+| | f37 | |
+| | f38 | |
+| | f40 | |
+| | f41 | |
 | boolShowClock | f42 | is Clock should be displayed|
 | boolClockRedraw | f43 | Clock title must be re-printed|
 | boolSecondHasChange | f44 | Second has changed ?|
+| | f45 | |
+| | f46 | |
+| | f47 | |
+| | f49 | |
+| | f50 | |
 | boolMusicEnded | f52 | |
+| | f53 | |
+| | f54 | |
+| | f55 | |
+| | f56 | |
+| | f57 | |
+| | f58 | |
+| | f59 | |
 | boolHasLookedBoncer | f60 | Is Larry already looked at the bouncer once ?|
+| | f61 | |
 | boolLarryWearCondom | f62 | Set when Larry has put (and wear) a Condom|
 | boolSexWithHooker | f63 | |
+| | f64 | |
+| | f65 | |
 | boolHasFreshBreath | f66 | Is Larry has a fresh breath ?|
+| | f67 | |
 | boolLarryDontHaveIt | f68 | Set when Larry is trying to use item he didn't have (yet ?)|
+| | f69 | |
+| | f70 | |
+| | f71 | |
+| | f72 | |
+| | f73 | |
+| | f74 | |
 | boolTimingDelayOut | f75 | |
+| | f76 | |
+| | f77 | |
+| | f78 | |
+| | f79 | |
+| | f80 | |
+| | f81 | |
+| | f82 | |
+| | f83 | |
+| | f84 | |
 | boolDisablePlayer | f85 | when true, player cannot move Larry|
+| | f87 | |
+| | f88 | |
+| | f89 | |
+| | f90 | |
+| | f91 | |
+| | f92 | |
+| | f93 | |
+| | f94 | |
+| | f95 | |
+| | f96 | |
+| | f97 | |
+| | f98 | |
+| | f100 | |
+| | f101 | |
+| | f102 | |
+| | f103 | |
+| | f104 | |
+| | f105 | |
+| | f106 | |
+| | f107 | |
+| | f108 | |
+| | f110 | |
+| | f111 | |
+| | f112 | |
+| | f113 | |
+| | f114 | |
+| | f115 | |
+| | f116 | |
+| | f117 | |
+| | f118 | |
+| | f119 | |
+| | f120 | |
+| | f121 | |
+| | f122 | |
+| | f124 | |
+| | f125 | |
+| | f126 | |
