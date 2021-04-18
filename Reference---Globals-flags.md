@@ -154,7 +154,7 @@ Determines the output mode of `print` and `print_at`
 | | f119 | |
 | | f120 | |
 | | f121 | |
-| | f122 | |
-| | f124 | |
-| | f125 | |
-| | f126 | |
+| | f122 | Disco & Fawn |
+| | f124 | Disco & Fawn |
+| | f125 | Disco & Fawn |
+| boolLarryBedFront | f126 | Penthouse : score point add for inflating the doll |
