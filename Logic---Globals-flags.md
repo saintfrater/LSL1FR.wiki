@@ -1,3 +1,27 @@
+# Flags
+
+Flags ID < 100 are more or less globals, flags ID > 100 can be used locally by the logic.  
+
+| flag name | flag ID |
+| --------- | ------- |
+| Ego on Water | f0 |
+| Ego is Obscured | f1 |
+| Input Received | f2 |
+| Ego on Signal Line | f3 |
+| Said Found Match | f4 |
+| New Room | f5 |
+| Game Restarted | f6 |
+| Script Disabled | f7 |
+| Joystick Double-Click Enabled | f8 |
+| Sound On | f9 |
+| Command Tracer Enabled | f10 |
+| Noise Channel Available | f11 |
+| Game Restored | f12 |
+| Inventory Selection Enabled | f13 |
+| Menu Enabled | f14 |
+| Message Windows Don't Pause Game | f15 |
+| Auto-restart | f16 |
+| Forced Auto-Loop Selection | f20 |
 
 
 boolDebugInGame                f30 [ set to debug question / cheat in game  
