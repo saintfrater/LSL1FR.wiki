@@ -142,18 +142,18 @@ Determines the output mode of `print` and `print_at`
 | | f106 | |
 | | f107 | |
 | | f108 | |
-| | f110 | |
-| | f111 | |
-| | f112 | |
-| | f113 | |
-| | f114 | |
-| | f115 | |
-| | f116 | |
-| | f117 | |
-| | f118 | |
-| | f119 | |
-| | f120 | |
-| | f121 | |
+| | f110 | Chapel Outside |
+| | f111 | Casino Honeymoon & Lift |
+| | f112 | Liquor Outside |
+| | f113 | Liquor Outside |
+| | f114 | Liquor Outside |
+| | f115 | Liquor Outside |
+| | f116 | Leftys bathroom |
+| | f117 | Cabaret |
+| | f118 | Casino & Disco outside, main game & Title Exit |
+| | f119 | Disco Outside |
+| | f120 | Logic0 |
+| | f121 | Liquor store |
 | | f122 | Disco & Fawn |
 | | f124 | Disco & Fawn |
 | | f125 | Disco & Fawn |
