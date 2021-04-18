@@ -1,3 +1,5 @@
+Sur cette page se trouvent les informations a propos des flags & variables utilisés localement par cette piece.  
+
 # Local flags used
 f201 : Larry is in front of cabinet  
 f202 : The cabinet door is open  
