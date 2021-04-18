@@ -69,11 +69,11 @@ Determines the output mode of `print` and `print_at`
 
 | flag name | flagID | descr |
 | ---------| ------ | ----- |
-| boolDebugInGame | f30 | set to debug question / cheat in game|
-| boolCallDebugger | f32 | |
-| | f33 | |
+| boolDebugInGame | f30 | Set to debug question / cheat in game|
+| boolCallDebugger | f32 | Casino Games Table & InGame & Setup & Logic0 |
+| | f33 | Casino Games Slot & Table & Debug |
 | | f34 | |
-| | f35 | |
+| | f35 | Logic 0 & Penthouse (Bed, lift, Hottub |
 | | f36 | |
 | | f37 | |
 | | f38 | |
@@ -141,7 +141,7 @@ Determines the output mode of `print` and `print_at`
 | | f105 | |
 | | f106 | |
 | | f107 | |
-| | f108 | |
+| | f108 | Cabaret & Leftys & Liquor Exterior & Liquor interior & Start |
 | | f110 | Chapel Outside |
 | | f111 | Casino Honeymoon & Lift |
 | | f112 | Liquor Outside |
@@ -157,4 +157,4 @@ Determines the output mode of `print` and `print_at`
 | | f122 | Disco & Fawn |
 | | f124 | Disco & Fawn |
 | | f125 | Disco & Fawn |
-| boolLarryBedFront | f126 | Penthouse : score point add for inflating the doll |
+| boolScoreInflatedDool | f126 | Penthouse Bedroom : score point add for inflating the doll |
